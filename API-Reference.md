@@ -4,8 +4,8 @@ events:
  * `ready`
  * `bump`
  * `wheeldrop`
- * `batterylow`
- * `odometry`
+ * `batterylow` (TODO)
+ * `odometry` (partial support)
 
 #### drive(forwardVelocity, radius)
 
