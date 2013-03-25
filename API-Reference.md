@@ -4,6 +4,7 @@ events:
  * `ready`
  * `bump`
  * `wheeldrop`
+ * `wall` (TODO)
  * `batterylow` (TODO)
  * `odometry` (partial support)
 
