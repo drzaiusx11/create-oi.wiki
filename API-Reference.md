@@ -6,6 +6,7 @@ events:
  * `wheeldrop`
  * `wall` (TODO)
  * `batterylow` (TODO)
+ * `buttonpress` (TODO)
  * `odometry` (partial support)
 
 #### drive(forwardVelocity, radius)
