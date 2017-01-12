@@ -2,10 +2,10 @@
 Attach an event handler function for a given event.
 
 Parameters:
- * `event`: the event to trigger callback on (see below)
+ * `event`: the event to trigger callback on (see event list below)
  * `callback`: function to call once event occurs
 
-events:
+## Event list:
 ### `ready` 
 The `ready` event is triggered once the Create has started up and is ready to accept further commands.
 
