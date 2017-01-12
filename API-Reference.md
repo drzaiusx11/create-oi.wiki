@@ -2,8 +2,8 @@
 Attach an event handler function for a given event.
 
 Parameters:
-`event`: the event to trigger callback on (see below)
-`callback`: function to call once event occurs
+ * `event`: the event to trigger callback on (see below)
+ * `callback`: function to call once event occurs
 
 events:
 ### `ready` 
