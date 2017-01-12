@@ -18,21 +18,21 @@ Data passed to callback: Object with 'which' property with possible values of 'l
 A `wheeldrop` event is triggered when one of the Create's wheels can no longer can sense the ground.
 
 Data passed to callback: None
-### directDrive(leftWheel, rightWheel)
+## directDrive(leftWheel, rightWheel)
 Sends individual velocity commands to each Create wheel.
 
 Parameters:
  * leftWheel: velocity in mm/s
  * rightWheel: velocity in mm/s
 
-### drive(forwardVelocity, radius)
+## drive(forwardVelocity, radius)
 Sends the Create forward at the given forward velocity and radius.
 
 Parameters:
  * forwardVelocity: velocity in mm/s
  * radius: radius of arc to perform in mm 
 
-### rotate(rotationalVelocity)
+## rotate(rotationalVelocity)
 Sends the Create rotating at the given velocity in mm/s
 
 Parameters:
