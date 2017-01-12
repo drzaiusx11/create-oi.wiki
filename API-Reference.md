@@ -5,6 +5,12 @@ Parameters:
  * `event`: the event to trigger callback on (see event list below)
  * `callback`: function to call once event occurs
 
+## off(event)
+Tells the Create to stop listening for a particular event
+
+Parameters:
+ * `event`: the event to suppress callbacks on (see event list below)
+
 ## Event list:
 ### `ready` 
 The `ready` event is triggered once the Create has started up and is ready to accept further commands.
