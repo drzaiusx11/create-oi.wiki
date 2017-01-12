@@ -15,7 +15,14 @@ A `bump` event is triggered when one of the Create's 3 bumper is hit.
 
 Data passed to callback: Object with 'which' property with possible values of 'left', 'right' or 'forward'
 ### `wheeldrop`
+A `wheeldrop` event is triggered when one of the Create's wheels can no longer can sense the ground.
 
+Data passed to callback: None
 ### drive(forwardVelocity, radius)
+Sends the Create forward at the given forward velocity and radius.
 
+Parameters:
+ * forwardVelocity: velocity in mm/s
+ * radius: radius of arc to perform in mm 
 ### rotate(rotationalVelocity)
+Sends the Create rotating at the given velocity in mm/s
