@@ -11,7 +11,7 @@ Tells the Create to stop listening for a particular event
 Parameters:
  * `event`: the event to suppress callbacks on (see event list below)
 
-## Event list:
+### _Event list:_
 ### `ready` 
 The `ready` event is triggered once the Create has started up and is ready to accept further commands.
 
