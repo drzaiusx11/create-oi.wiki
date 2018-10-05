@@ -36,7 +36,7 @@ Sends the Create forward at the given forward velocity and radius.
 
 Parameters:
  * forwardVelocity: velocity in mm/s
- * radius: radius of arc to perform in mm 
+ * radius: radius of arc to perform in radians 
 
 ## rotate(rotationalVelocity)
 Sends the Create rotating at the given velocity in mm/s
