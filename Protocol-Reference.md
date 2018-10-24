@@ -15,3 +15,4 @@ DATA packets (sensor data):
 |       19      |  NumberOfPkts |    Packet1    |      ...      |    PacketN    |    Checksum   |
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
+Checksum is the 8-bit complement of all of the bytes in the packet. Verification of the checksum should be 0xFF & (sum of all bytes in packet excluding checksum) == 0
